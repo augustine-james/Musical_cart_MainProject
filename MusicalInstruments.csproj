@@ -1,0 +1,1997 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{FFE367E1-3FEC-4854-9558-CFC3272C4CE4}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MusicalInstruments</RootNamespace>
+    <AssemblyName>MusicalInstruments</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin\css\vertical-layout-light\style.css" />
+    <Content Include="Admin\District.aspx" />
+    <Content Include="Admin\Category.aspx" />
+    <Content Include="Admin\AdminRegistrtion.aspx" />
+    <Content Include="Admin\images\auth\lockscreen-bg.jpg" />
+    <Content Include="Admin\images\auth\login-bg.jpg" />
+    <Content Include="Admin\images\auth\register-bg.jpg" />
+    <Content Include="Admin\images\carousel\banner_1.jpg" />
+    <Content Include="Admin\images\carousel\banner_10.jpg" />
+    <Content Include="Admin\images\carousel\banner_11.jpg" />
+    <Content Include="Admin\images\carousel\banner_12.jpg" />
+    <Content Include="Admin\images\carousel\banner_2.jpg" />
+    <Content Include="Admin\images\carousel\banner_3.jpg" />
+    <Content Include="Admin\images\carousel\banner_4.jpg" />
+    <Content Include="Admin\images\carousel\banner_5.jpg" />
+    <Content Include="Admin\images\carousel\banner_6.jpg" />
+    <Content Include="Admin\images\carousel\banner_7.jpg" />
+    <Content Include="Admin\images\carousel\banner_8.jpg" />
+    <Content Include="Admin\images\carousel\banner_9.jpg" />
+    <Content Include="Admin\images\demo\boxed-layout.jpg" />
+    <Content Include="Admin\images\demo\calendar.jpg" />
+    <Content Include="Admin\images\demo\compact-menu.jpg" />
+    <Content Include="Admin\images\demo\dark-sidebar.jpg" />
+    <Content Include="Admin\images\demo\email.jpg" />
+    <Content Include="Admin\images\demo\fixed-menu.jpg" />
+    <Content Include="Admin\images\demo\horizontal-menu-dark.jpg" />
+    <Content Include="Admin\images\demo\horizontal-menu-light.jpg" />
+    <Content Include="Admin\images\demo\icon-menu.jpg" />
+    <Content Include="Admin\images\demo\login.jpg" />
+    <Content Include="Admin\images\demo\portfolio.jpg" />
+    <Content Include="Admin\images\demo\pricing.jpg" />
+    <Content Include="Admin\images\demo\toggle-menu.jpg" />
+    <Content Include="Admin\images\demo\toggle-overlay-menu.jpg" />
+    <Content Include="Admin\images\demo\vertical-dark.jpg" />
+    <Content Include="Admin\images\demo\vertical-default.jpg" />
+    <Content Include="Admin\images\faces\face1.jpg" />
+    <Content Include="Admin\images\faces\face10.jpg" />
+    <Content Include="Admin\images\faces\face11.jpg" />
+    <Content Include="Admin\images\faces\face12.jpg" />
+    <Content Include="Admin\images\faces\face13.jpg" />
+    <Content Include="Admin\images\faces\face14.jpg" />
+    <Content Include="Admin\images\faces\face15.jpg" />
+    <Content Include="Admin\images\faces\face16.jpg" />
+    <Content Include="Admin\images\faces\face17.jpg" />
+    <Content Include="Admin\images\faces\face18.jpg" />
+    <Content Include="Admin\images\faces\face19.jpg" />
+    <Content Include="Admin\images\faces\face2.jpg" />
+    <Content Include="Admin\images\faces\face20.jpg" />
+    <Content Include="Admin\images\faces\face21.jpg" />
+    <Content Include="Admin\images\faces\face22.jpg" />
+    <Content Include="Admin\images\faces\face23.jpg" />
+    <Content Include="Admin\images\faces\face24.jpg" />
+    <Content Include="Admin\images\faces\face25.jpg" />
+    <Content Include="Admin\images\faces\face26.jpg" />
+    <Content Include="Admin\images\faces\face27.jpg" />
+    <Content Include="Admin\images\faces\face3.jpg" />
+    <Content Include="Admin\images\faces\face4.jpg" />
+    <Content Include="Admin\images\faces\face5.jpg" />
+    <Content Include="Admin\images\faces\face6.jpg" />
+    <Content Include="Admin\images\faces\face7.jpg" />
+    <Content Include="Admin\images\faces\face8.jpg" />
+    <Content Include="Admin\images\faces\face9.jpg" />
+    <Content Include="Admin\images\favicon.png" />
+    <Content Include="Admin\images\file-icons\128\001-interface-1.png" />
+    <Content Include="Admin\images\file-icons\128\002-tool.png" />
+    <Content Include="Admin\images\file-icons\128\003-interface.png" />
+    <Content Include="Admin\images\file-icons\128\004-folder-1.png" />
+    <Content Include="Admin\images\file-icons\128\005-database.png" />
+    <Content Include="Admin\images\file-icons\128\006-record.png" />
+    <Content Include="Admin\images\file-icons\128\007-folder.png" />
+    <Content Include="Admin\images\file-icons\128\008-archive.png" />
+    <Content Include="Admin\images\file-icons\256\001-interface-1.png" />
+    <Content Include="Admin\images\file-icons\256\002-tool.png" />
+    <Content Include="Admin\images\file-icons\256\003-interface.png" />
+    <Content Include="Admin\images\file-icons\256\004-folder-1.png" />
+    <Content Include="Admin\images\file-icons\256\005-database.png" />
+    <Content Include="Admin\images\file-icons\256\006-record.png" />
+    <Content Include="Admin\images\file-icons\256\007-folder.png" />
+    <Content Include="Admin\images\file-icons\256\008-archive.png" />
+    <Content Include="Admin\images\file-icons\512\001-interface-1.png" />
+    <Content Include="Admin\images\file-icons\512\002-tool.png" />
+    <Content Include="Admin\images\file-icons\512\003-interface.png" />
+    <Content Include="Admin\images\file-icons\512\004-folder-1.png" />
+    <Content Include="Admin\images\file-icons\512\005-database.png" />
+    <Content Include="Admin\images\file-icons\512\006-record.png" />
+    <Content Include="Admin\images\file-icons\512\007-folder.png" />
+    <Content Include="Admin\images\file-icons\512\008-archive.png" />
+    <Content Include="Admin\images\file-icons\64\001-interface-1.png" />
+    <Content Include="Admin\images\file-icons\64\002-tool.png" />
+    <Content Include="Admin\images\file-icons\64\003-interface.png" />
+    <Content Include="Admin\images\file-icons\64\004-folder-1.png" />
+    <Content Include="Admin\images\file-icons\64\005-database.png" />
+    <Content Include="Admin\images\file-icons\64\006-record.png" />
+    <Content Include="Admin\images\file-icons\64\007-folder.png" />
+    <Content Include="Admin\images\file-icons\64\008-archive.png" />
+    <Content Include="Admin\images\file-icons\flag\flag.png" />
+    <Content Include="Admin\images\lightbox\play-button.png" />
+    <Content Include="Admin\images\lightbox\thumb-v-v-1.jpg" />
+    <Content Include="Admin\images\lightbox\thumb-v-v-2.jpg" />
+    <Content Include="Admin\images\lightbox\thumb-v-y-1.jpg" />
+    <Content Include="Admin\images\lightbox\thumb-v-y-2.jpg" />
+    <Content Include="Admin\images\logo-dark.svg" />
+    <Content Include="Admin\images\logo-mini.svg" />
+    <Content Include="Admin\images\logo.svg" />
+    <Content Include="Admin\images\samples\1280x768\1.jpg" />
+    <Content Include="Admin\images\samples\1280x768\10.jpg" />
+    <Content Include="Admin\images\samples\1280x768\11.jpg" />
+    <Content Include="Admin\images\samples\1280x768\12.jpg" />
+    <Content Include="Admin\images\samples\1280x768\13.jpg" />
+    <Content Include="Admin\images\samples\1280x768\14.jpg" />
+    <Content Include="Admin\images\samples\1280x768\15.jpg" />
+    <Content Include="Admin\images\samples\1280x768\2.jpg" />
+    <Content Include="Admin\images\samples\1280x768\3.jpg" />
+    <Content Include="Admin\images\samples\1280x768\4.jpg" />
+    <Content Include="Admin\images\samples\1280x768\5.jpg" />
+    <Content Include="Admin\images\samples\1280x768\6.jpg" />
+    <Content Include="Admin\images\samples\1280x768\7.jpg" />
+    <Content Include="Admin\images\samples\1280x768\8.jpg" />
+    <Content Include="Admin\images\samples\1280x768\9.jpg" />
+    <Content Include="Admin\images\samples\300x300\1.jpg" />
+    <Content Include="Admin\images\samples\300x300\10.jpg" />
+    <Content Include="Admin\images\samples\300x300\11.jpg" />
+    <Content Include="Admin\images\samples\300x300\12.jpg" />
+    <Content Include="Admin\images\samples\300x300\13.jpg" />
+    <Content Include="Admin\images\samples\300x300\14.jpg" />
+    <Content Include="Admin\images\samples\300x300\15.jpg" />
+    <Content Include="Admin\images\samples\300x300\2.jpg" />
+    <Content Include="Admin\images\samples\300x300\3.jpg" />
+    <Content Include="Admin\images\samples\300x300\4.jpg" />
+    <Content Include="Admin\images\samples\300x300\5.jpg" />
+    <Content Include="Admin\images\samples\300x300\6.jpg" />
+    <Content Include="Admin\images\samples\300x300\7.jpg" />
+    <Content Include="Admin\images\samples\300x300\8.jpg" />
+    <Content Include="Admin\images\samples\300x300\9.jpg" />
+    <Content Include="Admin\images\sprites\blue.png" />
+    <Content Include="Admin\images\sprites\dark.png" />
+    <Content Include="Admin\images\sprites\flag.png" />
+    <Content Include="Admin\images\sprites\green.png" />
+    <Content Include="Admin\images\sprites\jsgrid-icons.png" />
+    <Content Include="Admin\images\sprites\red.png" />
+    <Content Include="Admin\images\sprites\yellow.png" />
+    <Content Include="Admin\js\ace.js" />
+    <Content Include="Admin\js\alerts.js" />
+    <Content Include="Admin\js\avgrund.js" />
+    <Content Include="Admin\js\bootstrap-table.js" />
+    <Content Include="Admin\js\bt-maxLength.js" />
+    <Content Include="Admin\js\c3.js" />
+    <Content Include="Admin\js\calendar.js" />
+    <Content Include="Admin\js\chart.js" />
+    <Content Include="Admin\js\chartist.js" />
+    <Content Include="Admin\js\circle-progress.js" />
+    <Content Include="Admin\js\clipboard.js" />
+    <Content Include="Admin\js\codeEditor.js" />
+    <Content Include="Admin\js\codemirror.js" />
+    <Content Include="Admin\js\context-menu.js" />
+    <Content Include="Admin\js\dashboard.js" />
+    <Content Include="Admin\js\data-table.js" />
+    <Content Include="Admin\js\db.js" />
+    <Content Include="Admin\js\demo.js" />
+    <Content Include="Admin\js\desktop-notification.js" />
+    <Content Include="Admin\js\dragula.js" />
+    <Content Include="Admin\js\dropify.js" />
+    <Content Include="Admin\js\dropzone.js" />
+    <Content Include="Admin\js\editorDemo.js" />
+    <Content Include="Admin\js\file-upload.js" />
+    <Content Include="Admin\js\flot-chart.js" />
+    <Content Include="Admin\js\form-addons.js" />
+    <Content Include="Admin\js\form-repeater.js" />
+    <Content Include="Admin\js\form-validation.js" />
+    <Content Include="Admin\js\formpickers.js" />
+    <Content Include="Admin\js\google-charts.js" />
+    <Content Include="Admin\js\google-maps.js" />
+    <Content Include="Admin\js\hoverable-collapse.js" />
+    <Content Include="Admin\js\ion-range-slider.js" />
+    <Content Include="Admin\js\jq.tablesort.js" />
+    <Content Include="Admin\js\jquery-file-upload.js" />
+    <Content Include="Admin\js\js-grid.js" />
+    <Content Include="Admin\js\just-gage.js" />
+    <Content Include="Admin\js\light-gallery.js" />
+    <Content Include="Admin\js\listify.js" />
+    <Content Include="Admin\js\mapael.js" />
+    <Content Include="Admin\js\mapael_example_1.js" />
+    <Content Include="Admin\js\mapael_example_2.js" />
+    <Content Include="Admin\js\maps.js" />
+    <Content Include="Admin\js\modal-demo.js" />
+    <Content Include="Admin\js\morris.js" />
+    <Content Include="Admin\js\no-ui-slider.js" />
+    <Content Include="Admin\js\off-canvas.js" />
+    <Content Include="Admin\js\owl-carousel.js" />
+    <Content Include="Admin\js\paginate.js" />
+    <Content Include="Admin\js\popover.js" />
+    <Content Include="Admin\js\profile-demo.js" />
+    <Content Include="Admin\js\progress-bar.js" />
+    <Content Include="Admin\js\rickshaw.js" />
+    <Content Include="Admin\js\select2.js" />
+    <Content Include="Admin\js\settings.js" />
+    <Content Include="Admin\js\sparkline.js" />
+    <Content Include="Admin\js\tablesorter.js" />
+    <Content Include="Admin\js\tabs.js" />
+    <Content Include="Admin\js\template.js" />
+    <Content Include="Admin\js\tight-grid.js" />
+    <Content Include="Admin\js\toastDemo.js" />
+    <Content Include="Admin\js\todolist.js" />
+    <Content Include="Admin\js\tooltips.js" />
+    <Content Include="Admin\js\typeahead.js" />
+    <Content Include="Admin\js\wizard.js" />
+    <Content Include="Admin\js\x-editable.js" />
+    <Content Include="Admin\pages\charts\chartjs.html" />
+    <Content Include="Admin\pages\documentation\documentation.html" />
+    <Content Include="Admin\pages\forms\basic_elements.html" />
+    <Content Include="Admin\pages\icons\mdi.html" />
+    <Content Include="Admin\pages\samples\error-404.html" />
+    <Content Include="Admin\pages\samples\error-500.html" />
+    <Content Include="Admin\pages\samples\login.html" />
+    <Content Include="Admin\pages\samples\register.html" />
+    <Content Include="Admin\pages\tables\basic-table.html" />
+    <Content Include="Admin\pages\ui-features\buttons.html" />
+    <Content Include="Admin\pages\ui-features\dropdowns.html" />
+    <Content Include="Admin\pages\ui-features\typography.html" />
+    <Content Include="Admin\partials\_footer.html" />
+    <Content Include="Admin\partials\_navbar.html" />
+    <Content Include="Admin\partials\_settings-panel.html" />
+    <Content Include="Admin\partials\_sidebar.html" />
+    <Content Include="Admin\Place.aspx" />
+    <Content Include="Admin\SellerView.aspx" />
+    <Content Include="Admin\Brand.aspx" />
+    <Content Include="Admin\AcceptedSellers.aspx" />
+    <Content Include="Admin\RejectedSellers.aspx" />
+    <Content Include="Admin\ComplaintsView.aspx" />
+    <Content Include="Admin\ComplaintSolved.aspx" />
+    <Content Include="Admin\ComplaintReply.aspx" />
+    <Content Include="Admin\SellersInstrumentView.aspx" />
+    <Content Include="Admin\State.aspx" />
+    <Content Include="Admin\AdminHome.aspx" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ace.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-beautify.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-code_lens.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-elastic_tabstops_lite.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-emmet.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-error_marker.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-keybinding_menu.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-language_tools.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-linking.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-modelist.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-options.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-prompt.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-rtl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-searchbox.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-settings_menu.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-spellcheck.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-split.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-static_highlight.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-statusbar.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-textarea.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-themelist.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\ext-whitespace.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\keybinding-emacs.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\keybinding-sublime.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\keybinding-vim.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\keybinding-vscode.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-abap.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-abc.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-actionscript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-ada.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-alda.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-apache_conf.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-apex.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-applescript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-aql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-asciidoc.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-asl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-assembly_x86.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-autohotkey.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-batchfile.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-c9search.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-cirru.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-clojure.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-cobol.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-coffee.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-coldfusion.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-crystal.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-csharp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-csound_document.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-csound_orchestra.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-csound_score.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-csp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-css.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-curly.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-c_cpp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-d.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-dart.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-diff.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-django.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-dockerfile.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-dot.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-drools.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-edifact.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-eiffel.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-ejs.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-elixir.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-elm.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-erlang.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-forth.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-fortran.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-fsharp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-fsl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-ftl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-gcode.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-gherkin.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-gitignore.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-glsl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-gobstones.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-golang.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-graphqlschema.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-groovy.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-haml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-handlebars.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-haskell.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-haskell_cabal.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-haxe.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-hjson.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-html.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-html_elixir.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-html_ruby.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-ini.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-io.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-jack.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-jade.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-java.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-javascript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-json.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-json5.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-jsoniq.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-jsp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-jssm.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-jsx.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-julia.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-kotlin.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-latex.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-less.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-liquid.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-lisp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-livescript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-logiql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-logtalk.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-lsl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-lua.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-luapage.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-lucene.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-makefile.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-markdown.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-mask.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-matlab.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-maze.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-mediawiki.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-mel.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-mixal.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-mushcode.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-mysql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-nginx.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-nim.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-nix.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-nsis.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-nunjucks.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-objectivec.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-ocaml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-pascal.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-perl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-perl6.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-pgsql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-php.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-php_laravel_blade.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-pig.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-plain_text.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-powershell.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-praat.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-prisma.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-prolog.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-properties.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-protobuf.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-puppet.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-python.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-qml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-r.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-razor.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-rdoc.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-red.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-redshift.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-rhtml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-rst.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-ruby.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-rust.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-sass.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-scad.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-scala.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-scheme.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-scss.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-sh.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-sjs.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-slim.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-smarty.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-snippets.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-soy_template.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-space.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-sparql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-sql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-sqlserver.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-stylus.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-svg.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-swift.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-tcl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-terraform.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-tex.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-text.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-textile.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-toml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-tsx.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-turtle.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-twig.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-typescript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-vala.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-vbscript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-velocity.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-verilog.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-vhdl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-visualforce.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-wollok.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-xml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-xquery.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-yaml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\mode-zeek.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\abap.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\abc.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\actionscript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\ada.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\alda.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\apache_conf.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\apex.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\applescript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\aql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\asciidoc.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\asl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\assembly_x86.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\autohotkey.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\batchfile.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\c9search.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\cirru.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\clojure.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\cobol.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\coffee.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\coldfusion.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\crystal.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\csharp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\csound_document.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\csound_orchestra.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\csound_score.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\csp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\css.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\curly.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\c_cpp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\d.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\dart.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\diff.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\django.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\dockerfile.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\dot.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\drools.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\edifact.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\eiffel.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\ejs.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\elixir.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\elm.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\erlang.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\forth.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\fortran.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\fsharp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\fsl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\ftl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\gcode.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\gherkin.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\gitignore.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\glsl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\gobstones.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\golang.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\graphqlschema.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\groovy.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\haml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\handlebars.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\haskell.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\haskell_cabal.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\haxe.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\hjson.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\html.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\html_elixir.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\html_ruby.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\ini.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\io.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\jack.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\jade.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\java.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\javascript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\json.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\json5.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\jsoniq.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\jsp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\jssm.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\jsx.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\julia.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\kotlin.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\latex.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\less.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\liquid.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\lisp.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\livescript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\logiql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\logtalk.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\lsl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\lua.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\luapage.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\lucene.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\makefile.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\markdown.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\mask.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\matlab.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\maze.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\mediawiki.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\mel.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\mixal.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\mushcode.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\mysql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\nginx.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\nim.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\nix.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\nsis.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\nunjucks.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\objectivec.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\ocaml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\pascal.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\perl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\perl6.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\pgsql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\php.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\php_laravel_blade.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\pig.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\plain_text.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\powershell.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\praat.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\prisma.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\prolog.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\properties.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\protobuf.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\puppet.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\python.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\qml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\r.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\razor.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\rdoc.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\red.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\redshift.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\rhtml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\rst.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\ruby.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\rust.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\sass.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\scad.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\scala.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\scheme.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\scss.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\sh.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\sjs.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\slim.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\smarty.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\snippets.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\soy_template.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\space.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\sparql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\sql.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\sqlserver.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\stylus.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\svg.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\swift.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\tcl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\terraform.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\tex.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\text.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\textile.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\toml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\tsx.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\turtle.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\twig.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\typescript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\vala.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\vbscript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\velocity.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\verilog.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\vhdl.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\visualforce.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\wollok.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\xml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\xquery.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\yaml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\snippets\zeek.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-ambiance.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-chaos.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-chrome.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-clouds.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-clouds_midnight.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-cobalt.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-crimson_editor.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-dawn.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-dracula.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-dreamweaver.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-eclipse.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-github.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-gob.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-gruvbox.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-idle_fingers.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-iplastic.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-katzenmilch.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-kr_theme.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-kuroir.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-merbivore.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-merbivore_soft.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-monokai.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-mono_industrial.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-nord_dark.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-pastel_on_dark.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-solarized_dark.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-solarized_light.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-sqlserver.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-terminal.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-textmate.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-tomorrow.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-tomorrow_night.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-tomorrow_night_blue.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-tomorrow_night_bright.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-tomorrow_night_eighties.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-twilight.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-vibrant_ink.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\theme-xcode.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-base.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-coffee.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-css.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-html.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-javascript.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-json.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-lua.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-php.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-xml.js" />
+    <Content Include="Admin\vendors\ace-builds\src-min\worker-xquery.js" />
+    <Content Include="Admin\vendors\chart.js\Chart.min.js" />
+    <Content Include="Admin\vendors\codemirror\ambiance.css" />
+    <Content Include="Admin\vendors\codemirror\codemirror.css" />
+    <Content Include="Admin\vendors\codemirror\codemirror.js" />
+    <Content Include="Admin\vendors\codemirror\javascript.js" />
+    <Content Include="Admin\vendors\codemirror\shell.js" />
+    <Content Include="Admin\vendors\css\vendor.bundle.base.css" />
+    <Content Include="Admin\vendors\font-awesome\css\font-awesome.min.css" />
+    <Content Include="Admin\vendors\font-awesome\fonts\fontawesome-webfont.svg" />
+    <Content Include="Admin\vendors\jquery-file-upload\jquery.uploadfile.min.js" />
+    <Content Include="Admin\vendors\jquery-file-upload\uploadfile.css" />
+    <Content Include="Admin\vendors\jquery.avgrund\jquery.avgrund.min.js" />
+    <Content Include="Admin\vendors\jsgrid\jsgrid-theme.min.css" />
+    <Content Include="Admin\vendors\js\vendor.bundle.base.js" />
+    <Content Include="Admin\vendors\mdi\css\materialdesignicons.min.css" />
+    <Content Include="Admin\vendors\mdi\fonts\materialdesignicons-webfont.svg" />
+    <Content Include="Admin\vendors\moment\moment.js" />
+    <Content Include="Admin\vendors\moment\moment.min.js" />
+    <Content Include="Admin\vendors\pwstabs\jquery.pwstabs.min.css" />
+    <Content Include="Admin\vendors\pwstabs\jquery.pwstabs.min.js" />
+    <Content Include="Admin\vendors\quill\quill.snow.css" />
+    <Content Include="Admin\vendors\select2\select2.min.css" />
+    <Content Include="Admin\vendors\select2\select2.min.js" />
+    <Content Include="Admin\vendors\simplemde\simplemde.min.css" />
+    <Content Include="Admin\vendors\tinymce\changelog.txt" />
+    <Content Include="Admin\vendors\tinymce\jquery.tinymce.js" />
+    <Content Include="Admin\vendors\tinymce\jquery.tinymce.min.js" />
+    <Content Include="Admin\vendors\tinymce\license.txt" />
+    <Content Include="Admin\vendors\tinymce\plugins\advlist\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\advlist\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\advlist\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\anchor\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\anchor\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\anchor\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\autolink\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\autolink\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\autolink\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\autoresize\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\autoresize\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\autoresize\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\autosave\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\autosave\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\autosave\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\bbcode\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\bbcode\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\bbcode\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\charmap\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\charmap\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\charmap\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\codesample\css\prism.css" />
+    <Content Include="Admin\vendors\tinymce\plugins\codesample\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\codesample\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\codesample\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\code\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\code\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\code\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\colorpicker\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\colorpicker\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\colorpicker\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\contextmenu\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\contextmenu\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\contextmenu\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\directionality\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\directionality\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\directionality\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-cool.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-cry.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-embarassed.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-foot-in-mouth.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-frown.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-innocent.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-kiss.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-laughing.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-money-mouth.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-sealed.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-smile.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-surprised.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-tongue-out.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-undecided.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-wink.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\img\smiley-yell.gif" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\emoticons\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\fullpage\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\fullpage\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\fullpage\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\fullscreen\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\fullscreen\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\fullscreen\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\help\img\logo.png" />
+    <Content Include="Admin\vendors\tinymce\plugins\help\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\help\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\help\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\hr\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\hr\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\hr\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\imagetools\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\imagetools\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\imagetools\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\image\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\image\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\image\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\importcss\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\importcss\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\importcss\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\insertdatetime\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\insertdatetime\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\insertdatetime\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\legacyoutput\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\legacyoutput\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\legacyoutput\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\link\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\link\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\link\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\lists\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\lists\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\lists\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\media\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\media\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\media\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\nonbreaking\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\nonbreaking\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\nonbreaking\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\noneditable\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\noneditable\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\noneditable\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\pagebreak\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\pagebreak\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\pagebreak\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\paste\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\paste\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\paste\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\preview\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\preview\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\preview\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\print\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\print\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\print\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\save\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\save\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\save\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\searchreplace\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\searchreplace\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\searchreplace\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\spellchecker\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\spellchecker\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\spellchecker\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\tabfocus\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\tabfocus\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\tabfocus\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\table\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\table\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\table\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\template\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\template\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\template\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\textcolor\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\textcolor\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\textcolor\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\textpattern\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\textpattern\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\textpattern\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\toc\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\toc\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\toc\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\visualblocks\css\visualblocks.css" />
+    <Content Include="Admin\vendors\tinymce\plugins\visualblocks\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\visualblocks\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\visualblocks\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\visualchars\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\visualchars\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\visualchars\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\wordcount\index.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\wordcount\plugin.js" />
+    <Content Include="Admin\vendors\tinymce\plugins\wordcount\plugin.min.js" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\content.inline.min.css" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\content.min.css" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\fonts\tinymce-small.svg" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\fonts\tinymce.svg" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\img\anchor.gif" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\img\loader.gif" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\img\object.gif" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\img\trans.gif" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\skin.min.css" />
+    <Content Include="Admin\vendors\tinymce\themes\inlite\index.js" />
+    <Content Include="Admin\vendors\tinymce\themes\inlite\theme.js" />
+    <Content Include="Admin\vendors\tinymce\themes\inlite\theme.min.js" />
+    <Content Include="Admin\vendors\tinymce\themes\modern\index.js" />
+    <Content Include="Admin\vendors\tinymce\themes\modern\theme.js" />
+    <Content Include="Admin\vendors\tinymce\themes\modern\theme.min.js" />
+    <Content Include="Admin\vendors\tinymce\tinymce.jquery.js" />
+    <Content Include="Admin\vendors\tinymce\tinymce.jquery.min.js" />
+    <Content Include="Admin\vendors\tinymce\tinymce.js" />
+    <Content Include="Admin\vendors\tinymce\tinymce.min.js" />
+    <Content Include="Admin\vendors\twbs-pagination\jquery.twbsPagination.min.js" />
+    <Content Include="Admin\vendors\typeahead.js\typeahead.bundle.min.js" />
+    <Content Include="Admin\vendors\typicons\typicons.css" />
+    <Content Include="Admin\vendors\typicons\typicons.svg" />
+    <Content Include="Admin\ViewSellerProof1.aspx" />
+    <Content Include="Admin\ViewSellerProof2.aspx" />
+    <Content Include="Admin\ViewFeedbacks.aspx" />
+    <Content Include="Admin\ReportDaywiseOrders.aspx" />
+    <Content Include="Admin\ReportUsers.aspx" />
+    <Content Include="Admin\ReportPIE.aspx" />
+    <Content Include="Admin\ReportPIE2.aspx" />
+    <Content Include="Admin\ReportPIE3.aspx" />
+    <Content Include="Admin\AdminChangepwd.aspx" />
+    <Content Include="Guest\css\bootstrap.min.css" />
+    <Content Include="Guest\css\style.css" />
+    <Content Include="Guest\css\tiny-slider.css" />
+    <Content Include="Guest\images\bag.svg" />
+    <Content Include="Guest\images\bowl-2.png" />
+    <Content Include="Guest\images\bowl-3.png" />
+    <Content Include="Guest\images\cart.svg" />
+    <Content Include="Guest\images\couch.png" />
+    <Content Include="Guest\images\couch1.png" />
+    <Content Include="Guest\images\cross.svg" />
+    <Content Include="Guest\images\dots-green.svg" />
+    <Content Include="Guest\images\dots-light.svg" />
+    <Content Include="Guest\images\dots-yellow.svg" />
+    <Content Include="Guest\images\envelope-outline.svg" />
+    <Content Include="Guest\images\img-grid-1.jpg" />
+    <Content Include="Guest\images\img-grid-2.jpg" />
+    <Content Include="Guest\images\img-grid-3.jpg" />
+    <Content Include="Guest\images\l.jpg" />
+    <Content Include="Guest\images\person-1.jpg" />
+    <Content Include="Guest\images\person-1.png" />
+    <Content Include="Guest\images\person_1.jpg" />
+    <Content Include="Guest\images\person_2.jpg" />
+    <Content Include="Guest\images\person_3.jpg" />
+    <Content Include="Guest\images\person_4.jpg" />
+    <Content Include="Guest\images\post-1.jpg" />
+    <Content Include="Guest\images\post-2.jpg" />
+    <Content Include="Guest\images\post-3.jpg" />
+    <Content Include="Guest\images\product-1.png" />
+    <Content Include="Guest\images\product-2.png" />
+    <Content Include="Guest\images\product-3.png" />
+    <Content Include="Guest\images\return.svg" />
+    <Content Include="Guest\images\sofa.png" />
+    <Content Include="Guest\images\support.svg" />
+    <Content Include="Guest\images\truck.svg" />
+    <Content Include="Guest\images\user.svg" />
+    <Content Include="Guest\images\why-choose-us-img.jpg" />
+    <Content Include="Guest\js\bootstrap.bundle.min.js" />
+    <Content Include="Guest\js\custom.js" />
+    <Content Include="Guest\js\tiny-slider.js" />
+    <Content Include="Guest\Login\css\main.css" />
+    <Content Include="Guest\Login\css\util.css" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\css\font-awesome.css" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\css\font-awesome.min.css" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.svg" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\HELP-US-OUT.txt" />
+    <Content Include="Guest\Login\fonts\montserrat\OFL.txt" />
+    <Content Include="Guest\Login\images\icons\favicon.ico" />
+    <Content Include="Guest\Login\images\img-01.png" />
+    <Content Include="Guest\Login\js\main.js" />
+    <Content Include="Guest\Login\Login.aspx" />
+    <Content Include="Guest\Login\vendor\animate\animate.css" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap.css" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap.min.css" />
+    <Content Include="Guest\Login\vendor\bootstrap\js\bootstrap.js" />
+    <Content Include="Guest\Login\vendor\bootstrap\js\bootstrap.min.js" />
+    <Content Include="Guest\Login\vendor\bootstrap\js\popper.js" />
+    <Content Include="Guest\Login\vendor\bootstrap\js\popper.min.js" />
+    <Content Include="Guest\Login\vendor\bootstrap\js\tooltip.js" />
+    <Content Include="Guest\Login\vendor\css-hamburgers\hamburgers.css" />
+    <Content Include="Guest\Login\vendor\css-hamburgers\hamburgers.min.css" />
+    <Content Include="Guest\Login\vendor\jquery\jquery-3.2.1.min.js" />
+    <Content Include="Guest\Login\vendor\select2\select2.css" />
+    <Content Include="Guest\Login\vendor\select2\select2.js" />
+    <Content Include="Guest\Login\vendor\select2\select2.min.css" />
+    <Content Include="Guest\Login\vendor\select2\select2.min.js" />
+    <Content Include="Guest\Login\vendor\tilt\tilt.jquery.min.js" />
+    <Content Include="Guest\UserReg.aspx" />
+    <Content Include="Guest\SellerReg.aspx" />
+    <Content Include="Guest\Rejectedsellerlogin.aspx" />
+    <Content Include="Guest\verificationsellers.aspx" />
+    <Content Include="Guest\GuestHome.aspx" />
+    <Content Include="Guest\Register.aspx" />
+    <Content Include="Guest\AboutUs.aspx" />
+    <Content Include="Guest\ForgotPassword.aspx" />
+    <Content Include="Seller\css\bootstrap.min.css" />
+    <Content Include="Seller\css\bootstrap\mixins\_border-radius.css" />
+    <Content Include="Seller\css\bootstrap\mixins\_screen-reader.css" />
+    <Content Include="Seller\css\bootstrap\mixins\_visibility.css" />
+    <Content Include="Seller\css\bootstrap\utilities\_stretched-link.css" />
+    <Content Include="Seller\css\bootstrap\_media.css" />
+    <Content Include="Seller\css\style.css" />
+    <Content Include="Seller\images\logo.jpg" />
+    <Content Include="Seller\js\bootstrap.min.js" />
+    <Content Include="Seller\js\jquery.min.js" />
+    <Content Include="Seller\js\main.js" />
+    <Content Include="Seller\js\popper.js" />
+    <Content Include="Seller\SellerHome.aspx" />
+    <Content Include="Seller\ViewSellerProfile.aspx" />
+    <Content Include="Seller\EditSellerProfile.aspx" />
+    <Content Include="Seller\InstrumentReg.aspx" />
+    <Content Include="Seller\InstrumentsView.aspx" />
+    <Content Include="Seller\InstrumentsEdit.aspx" />
+    <Content Include="Seller\SellerChangePassword.aspx" />
+    <Content Include="Seller\AddStock.aspx" />
+    <Content Include="Seller\OrdersPaid.aspx" />
+    <Content Include="Seller\OrdersShipped.aspx" />
+    <Content Include="Seller\OrderOutNow.aspx" />
+    <Content Include="Seller\OrderDelivered.aspx" />
+    <Content Include="Seller\ViewFeedbacks.aspx" />
+    <Content Include="Seller\ViewSelPhoto.aspx" />
+    <Content Include="User\css\bootstrap.min.css" />
+    <Content Include="User\css\style.css" />
+    <Content Include="User\css\tiny-slider.css" />
+    <Content Include="User\images\bag.svg" />
+    <Content Include="User\images\bowl-2.png" />
+    <Content Include="User\images\bowl-3.png" />
+    <Content Include="User\images\cart.svg" />
+    <Content Include="User\images\couch.png" />
+    <Content Include="User\images\cross.svg" />
+    <Content Include="User\images\dots-green.svg" />
+    <Content Include="User\images\dots-light.svg" />
+    <Content Include="User\images\dots-yellow.svg" />
+    <Content Include="User\images\envelope-outline.svg" />
+    <Content Include="User\images\img-grid-1.jpg" />
+    <Content Include="User\images\img-grid-2.jpg" />
+    <Content Include="User\images\img-grid-3.jpg" />
+    <Content Include="User\images\l.jpg" />
+    <Content Include="User\images\person-1.jpg" />
+    <Content Include="User\images\person-1.png" />
+    <Content Include="User\images\person_1.jpg" />
+    <Content Include="User\images\person_2.jpg" />
+    <Content Include="User\images\person_3.jpg" />
+    <Content Include="User\images\person_4.jpg" />
+    <Content Include="User\images\post-1.jpg" />
+    <Content Include="User\images\post-2.jpg" />
+    <Content Include="User\images\post-3.jpg" />
+    <Content Include="User\images\product-1.png" />
+    <Content Include="User\images\product-2.png" />
+    <Content Include="User\images\product-3.png" />
+    <Content Include="User\images\return.svg" />
+    <Content Include="User\images\sofa.png" />
+    <Content Include="User\images\support.svg" />
+    <Content Include="User\images\truck.svg" />
+    <Content Include="User\images\user.svg" />
+    <Content Include="User\images\why-choose-us-img.jpg" />
+    <Content Include="User\js\bootstrap.bundle.min.js" />
+    <Content Include="User\js\custom.js" />
+    <Content Include="User\js\tiny-slider.js" />
+    <Content Include="User\Payment\first.aspx" />
+    <Content Include="User\Payment\Icons\1391796956_payment_method_master_card.png" />
+    <Content Include="User\Payment\Icons\1391796960_payment_method_card_visa.png" />
+    <Content Include="User\Payment\Icons\1391813453_mastercard1.gif" />
+    <Content Include="User\Payment\Icons\1391813456_visa2.gif" />
+    <Content Include="User\Payment\Icons\1391813466_westernunion.gif" />
+    <Content Include="User\Payment\Icons\1391813469_cirrus1.gif" />
+    <Content Include="User\Payment\Icons\1391813512_paypal.png" />
+    <Content Include="User\Payment\Icons\1391813513_visa1.gif" />
+    <Content Include="User\Payment\Icons\1391813515_credit_card.png" />
+    <Content Include="User\Payment\Icons\1391813769_printer.png" />
+    <Content Include="User\Payment\Images\1391796956_payment_method_master_card.png" />
+    <Content Include="User\Payment\Images\1391796960_payment_method_card_visa.png" />
+    <Content Include="User\Payment\Images\dp_hm_slider03.jpg" />
+    <Content Include="User\Payment\Images\firstdataglobal_cardinal_centinel_3d-secure_b909dac69bbd832054c1bf467e389c8f_verified_by_visa_1.gif" />
+    <Content Include="User\Payment\Images\ImgSml_PaymentGateway.jpg" />
+    <Content Include="User\Payment\Images\loading.gif" />
+    <Content Include="User\Payment\Images\msc.gif" />
+    <Content Include="User\Payment\Images\payment-gateway-security.jpg" />
+    <Content Include="User\Payment\Images\payment_gateway.png" />
+    <Content Include="User\Payment\Images\Process1.JPG" />
+    <Content Include="User\Payment\Images\Process2.JPG" />
+    <Content Include="User\Payment\Images\secure.jpg" />
+    <Content Include="User\Payment\Images\seq.JPG" />
+    <Content Include="User\Payment\Images\vbv.gif" />
+    <Content Include="User\Payment\second.aspx" />
+    <Content Include="User\Payment\thrid.aspx" />
+    <Content Include="User\Payment\fourth.aspx" />
+    <Content Include="User\Payment\fifth.aspx" />
+    <Content Include="User\UserHome.aspx" />
+    <Content Include="User\EditProfile.aspx" />
+    <Content Include="User\ViewMyProfile.aspx" />
+    <Content Include="User\ComplaintPost.aspx" />
+    <Content Include="User\ComplaintReplyView.aspx" />
+    <Content Include="User\UserChangePassword.aspx" />
+    <Content Include="User\CartDetails.aspx" />
+    <Content Include="User\MyCartView.aspx" />
+    <Content Include="User\MyCartEdit.aspx" />
+    <Content Include="User\AboutUs.aspx" />
+    <Content Include="User\MyOrders.aspx" />
+    <Content Include="User\InstrumentView.aspx" />
+    <Content Include="User\PostFeedback.aspx" />
+    <Content Include="User\ViewFeedback.aspx" />
+    <Content Include="User\feedbackselect.aspx" />
+    <Content Include="User\ViewUserPhoto.aspx" />
+    <Content Include="User\FeedbackEdit.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\AdminMaster.Master.cs">
+      <DependentUpon>AdminMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminMaster.Master.designer.cs">
+      <DependentUpon>AdminMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\District.aspx.cs">
+      <DependentUpon>District.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\District.aspx.designer.cs">
+      <DependentUpon>District.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Category.aspx.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Category.aspx.designer.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminRegistrtion.aspx.cs">
+      <DependentUpon>AdminRegistrtion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminRegistrtion.aspx.designer.cs">
+      <DependentUpon>AdminRegistrtion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Place.aspx.cs">
+      <DependentUpon>Place.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Place.aspx.designer.cs">
+      <DependentUpon>Place.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\SellerView.aspx.cs">
+      <DependentUpon>SellerView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\SellerView.aspx.designer.cs">
+      <DependentUpon>SellerView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Brand.aspx.cs">
+      <DependentUpon>Brand.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Brand.aspx.designer.cs">
+      <DependentUpon>Brand.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AcceptedSellers.aspx.cs">
+      <DependentUpon>AcceptedSellers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AcceptedSellers.aspx.designer.cs">
+      <DependentUpon>AcceptedSellers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\RejectedSellers.aspx.cs">
+      <DependentUpon>RejectedSellers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\RejectedSellers.aspx.designer.cs">
+      <DependentUpon>RejectedSellers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ComplaintsView.aspx.cs">
+      <DependentUpon>ComplaintsView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ComplaintsView.aspx.designer.cs">
+      <DependentUpon>ComplaintsView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ComplaintSolved.aspx.cs">
+      <DependentUpon>ComplaintSolved.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ComplaintSolved.aspx.designer.cs">
+      <DependentUpon>ComplaintSolved.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ComplaintReply.aspx.cs">
+      <DependentUpon>ComplaintReply.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ComplaintReply.aspx.designer.cs">
+      <DependentUpon>ComplaintReply.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\SellersInstrumentView.aspx.cs">
+      <DependentUpon>SellersInstrumentView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\SellersInstrumentView.aspx.designer.cs">
+      <DependentUpon>SellersInstrumentView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\State.aspx.cs">
+      <DependentUpon>State.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\State.aspx.designer.cs">
+      <DependentUpon>State.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminHome.aspx.cs">
+      <DependentUpon>AdminHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminHome.aspx.designer.cs">
+      <DependentUpon>AdminHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ViewSellerProof1.aspx.cs">
+      <DependentUpon>ViewSellerProof1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ViewSellerProof1.aspx.designer.cs">
+      <DependentUpon>ViewSellerProof1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ViewSellerProof2.aspx.cs">
+      <DependentUpon>ViewSellerProof2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ViewSellerProof2.aspx.designer.cs">
+      <DependentUpon>ViewSellerProof2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ViewFeedbacks.aspx.cs">
+      <DependentUpon>ViewFeedbacks.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ViewFeedbacks.aspx.designer.cs">
+      <DependentUpon>ViewFeedbacks.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ReportDaywiseOrders.aspx.cs">
+      <DependentUpon>ReportDaywiseOrders.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ReportDaywiseOrders.aspx.designer.cs">
+      <DependentUpon>ReportDaywiseOrders.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ReportUsers.aspx.cs">
+      <DependentUpon>ReportUsers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ReportUsers.aspx.designer.cs">
+      <DependentUpon>ReportUsers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ReportPIE.aspx.cs">
+      <DependentUpon>ReportPIE.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ReportPIE.aspx.designer.cs">
+      <DependentUpon>ReportPIE.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ReportPIE2.aspx.cs">
+      <DependentUpon>ReportPIE2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ReportPIE2.aspx.designer.cs">
+      <DependentUpon>ReportPIE2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ReportPIE3.aspx.cs">
+      <DependentUpon>ReportPIE3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ReportPIE3.aspx.designer.cs">
+      <DependentUpon>ReportPIE3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminChangepwd.aspx.cs">
+      <DependentUpon>AdminChangepwd.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminChangepwd.aspx.designer.cs">
+      <DependentUpon>AdminChangepwd.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\GuestMaster.Master.cs">
+      <DependentUpon>GuestMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\GuestMaster.Master.designer.cs">
+      <DependentUpon>GuestMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\Login\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\Login\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\UserReg.aspx.cs">
+      <DependentUpon>UserReg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\UserReg.aspx.designer.cs">
+      <DependentUpon>UserReg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\SellerReg.aspx.cs">
+      <DependentUpon>SellerReg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\SellerReg.aspx.designer.cs">
+      <DependentUpon>SellerReg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\Rejectedsellerlogin.aspx.cs">
+      <DependentUpon>Rejectedsellerlogin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\Rejectedsellerlogin.aspx.designer.cs">
+      <DependentUpon>Rejectedsellerlogin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\verificationsellers.aspx.cs">
+      <DependentUpon>verificationsellers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\verificationsellers.aspx.designer.cs">
+      <DependentUpon>verificationsellers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\GuestHome.aspx.cs">
+      <DependentUpon>GuestHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\GuestHome.aspx.designer.cs">
+      <DependentUpon>GuestHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\AboutUs.aspx.cs">
+      <DependentUpon>AboutUs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\AboutUs.aspx.designer.cs">
+      <DependentUpon>AboutUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guest\ForgotPassword.aspx.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Guest\ForgotPassword.aspx.designer.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Seller\SellerMaster.Master.cs">
+      <DependentUpon>SellerMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\SellerMaster.Master.designer.cs">
+      <DependentUpon>SellerMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\SellerHome.aspx.cs">
+      <DependentUpon>SellerHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\SellerHome.aspx.designer.cs">
+      <DependentUpon>SellerHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\ViewSellerProfile.aspx.cs">
+      <DependentUpon>ViewSellerProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\ViewSellerProfile.aspx.designer.cs">
+      <DependentUpon>ViewSellerProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\EditSellerProfile.aspx.cs">
+      <DependentUpon>EditSellerProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\EditSellerProfile.aspx.designer.cs">
+      <DependentUpon>EditSellerProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\InstrumentReg.aspx.cs">
+      <DependentUpon>InstrumentReg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\InstrumentReg.aspx.designer.cs">
+      <DependentUpon>InstrumentReg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\InstrumentsView.aspx.cs">
+      <DependentUpon>InstrumentsView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\InstrumentsView.aspx.designer.cs">
+      <DependentUpon>InstrumentsView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\InstrumentsEdit.aspx.cs">
+      <DependentUpon>InstrumentsEdit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\InstrumentsEdit.aspx.designer.cs">
+      <DependentUpon>InstrumentsEdit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\SellerChangePassword.aspx.cs">
+      <DependentUpon>SellerChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\SellerChangePassword.aspx.designer.cs">
+      <DependentUpon>SellerChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\AddStock.aspx.cs">
+      <DependentUpon>AddStock.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\AddStock.aspx.designer.cs">
+      <DependentUpon>AddStock.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\OrdersPaid.aspx.cs">
+      <DependentUpon>OrdersPaid.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\OrdersPaid.aspx.designer.cs">
+      <DependentUpon>OrdersPaid.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\OrdersShipped.aspx.cs">
+      <DependentUpon>OrdersShipped.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\OrdersShipped.aspx.designer.cs">
+      <DependentUpon>OrdersShipped.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\OrderOutNow.aspx.cs">
+      <DependentUpon>OrderOutNow.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\OrderOutNow.aspx.designer.cs">
+      <DependentUpon>OrderOutNow.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\OrderDelivered.aspx.cs">
+      <DependentUpon>OrderDelivered.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\OrderDelivered.aspx.designer.cs">
+      <DependentUpon>OrderDelivered.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\ViewFeedbacks.aspx.cs">
+      <DependentUpon>ViewFeedbacks.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\ViewFeedbacks.aspx.designer.cs">
+      <DependentUpon>ViewFeedbacks.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Seller\ViewSelPhoto.aspx.cs">
+      <DependentUpon>ViewSelPhoto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Seller\ViewSelPhoto.aspx.designer.cs">
+      <DependentUpon>ViewSelPhoto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Payment\pay.Master.cs">
+      <DependentUpon>pay.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Payment\pay.Master.designer.cs">
+      <DependentUpon>pay.Master</DependentUpon>
+    </Compile>
+    <Compile Include="User\Payment\first.aspx.cs">
+      <DependentUpon>first.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Payment\first.aspx.designer.cs">
+      <DependentUpon>first.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Payment\second.aspx.cs">
+      <DependentUpon>second.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Payment\second.aspx.designer.cs">
+      <DependentUpon>second.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Payment\thrid.aspx.cs">
+      <DependentUpon>thrid.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Payment\thrid.aspx.designer.cs">
+      <DependentUpon>thrid.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Payment\fourth.aspx.cs">
+      <DependentUpon>fourth.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Payment\fourth.aspx.designer.cs">
+      <DependentUpon>fourth.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Payment\fifth.aspx.cs">
+      <DependentUpon>fifth.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Payment\fifth.aspx.designer.cs">
+      <DependentUpon>fifth.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\UserHome.aspx.cs">
+      <DependentUpon>UserHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\UserHome.aspx.designer.cs">
+      <DependentUpon>UserHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\UserMaster.Master.cs">
+      <DependentUpon>UserMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\UserMaster.Master.designer.cs">
+      <DependentUpon>UserMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="User\EditProfile.aspx.cs">
+      <DependentUpon>EditProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\EditProfile.aspx.designer.cs">
+      <DependentUpon>EditProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\ViewMyProfile.aspx.cs">
+      <DependentUpon>ViewMyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\ViewMyProfile.aspx.designer.cs">
+      <DependentUpon>ViewMyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\ComplaintPost.aspx.cs">
+      <DependentUpon>ComplaintPost.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\ComplaintPost.aspx.designer.cs">
+      <DependentUpon>ComplaintPost.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\ComplaintReplyView.aspx.cs">
+      <DependentUpon>ComplaintReplyView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\ComplaintReplyView.aspx.designer.cs">
+      <DependentUpon>ComplaintReplyView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\UserChangePassword.aspx.cs">
+      <DependentUpon>UserChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\UserChangePassword.aspx.designer.cs">
+      <DependentUpon>UserChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\CartDetails.aspx.cs">
+      <DependentUpon>CartDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\CartDetails.aspx.designer.cs">
+      <DependentUpon>CartDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\MyCartView.aspx.cs">
+      <DependentUpon>MyCartView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\MyCartView.aspx.designer.cs">
+      <DependentUpon>MyCartView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\MyCartEdit.aspx.cs">
+      <DependentUpon>MyCartEdit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\MyCartEdit.aspx.designer.cs">
+      <DependentUpon>MyCartEdit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\AboutUs.aspx.cs">
+      <DependentUpon>AboutUs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\AboutUs.aspx.designer.cs">
+      <DependentUpon>AboutUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\MyOrders.aspx.cs">
+      <DependentUpon>MyOrders.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\MyOrders.aspx.designer.cs">
+      <DependentUpon>MyOrders.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\InstrumentView.aspx.cs">
+      <DependentUpon>InstrumentView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\InstrumentView.aspx.designer.cs">
+      <DependentUpon>InstrumentView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\PostFeedback.aspx.cs">
+      <DependentUpon>PostFeedback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\PostFeedback.aspx.designer.cs">
+      <DependentUpon>PostFeedback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\ViewFeedback.aspx.cs">
+      <DependentUpon>ViewFeedback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\ViewFeedback.aspx.designer.cs">
+      <DependentUpon>ViewFeedback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\feedbackselect.aspx.cs">
+      <DependentUpon>feedbackselect.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\feedbackselect.aspx.designer.cs">
+      <DependentUpon>feedbackselect.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\ViewUserPhoto.aspx.cs">
+      <DependentUpon>ViewUserPhoto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\ViewUserPhoto.aspx.designer.cs">
+      <DependentUpon>ViewUserPhoto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\FeedbackEdit.aspx.cs">
+      <DependentUpon>FeedbackEdit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\FeedbackEdit.aspx.designer.cs">
+      <DependentUpon>FeedbackEdit.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin\AdminMaster.Master" />
+    <Content Include="Guest\GuestMaster.Master" />
+    <Content Include="Admin\css\maps\horizontal-layout-dark\style.css.map" />
+    <Content Include="Admin\css\maps\horizontal-layout-light\style.css.map" />
+    <Content Include="Admin\css\maps\horizontal-layout\style.css.map" />
+    <Content Include="Admin\css\maps\vertical-layout-dark\style.css.map" />
+    <Content Include="Admin\css\maps\vertical-layout-light\style.css.map" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Black.eot" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Black.ttf" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Black.woff" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Black.woff2" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Bold.eot" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Bold.ttf" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Bold.woff" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Bold.woff2" />
+    <Content Include="Admin\fonts\Poppins\Poppins-ExtraBold.eot" />
+    <Content Include="Admin\fonts\Poppins\Poppins-ExtraBold.ttf" />
+    <Content Include="Admin\fonts\Poppins\Poppins-ExtraBold.woff" />
+    <Content Include="Admin\fonts\Poppins\Poppins-ExtraBold.woff2" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Light.eot" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Light.ttf" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Light.woff" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Light.woff2" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Medium.eot" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Medium.ttf" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Medium.woff" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Medium.woff2" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Regular.eot" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Regular.ttf" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Regular.woff" />
+    <Content Include="Admin\fonts\Poppins\Poppins-Regular.woff2" />
+    <Content Include="Admin\fonts\Poppins\Poppins-SemiBold.eot" />
+    <Content Include="Admin\fonts\Poppins\Poppins-SemiBold.ttf" />
+    <Content Include="Admin\fonts\Poppins\Poppins-SemiBold.woff" />
+    <Content Include="Admin\fonts\Poppins\Poppins-SemiBold.woff2" />
+    <Content Include="Admin\scss\common\light\common.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_bar-loader.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_circle-loader.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_colored-balls.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_dot-opacity-loader.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_flip-square-loader.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_glowing-ball.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_jumping-dots-loader.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_loaders.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_moving-square-loader.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_pixel-loader.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_square-box.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_square-path-loader.scss" />
+    <Content Include="Admin\scss\common\light\components\loaders\_variables.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_ace.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_avgrund.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_codemirror.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_icheck.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_jquery-file-upload.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_progressbar-js.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_pws-tabs.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_quill.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_select2.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_summernote.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_tags.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_tinymce.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_toast.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_typeahead.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_wysieditor.scss" />
+    <Content Include="Admin\scss\common\light\components\plugin-overrides\_x-editable.scss" />
+    <Content Include="Admin\scss\common\light\components\_accordions.scss" />
+    <Content Include="Admin\scss\common\light\components\_badges.scss" />
+    <Content Include="Admin\scss\common\light\components\_breadcrumbs.scss" />
+    <Content Include="Admin\scss\common\light\components\_buttons.scss" />
+    <Content Include="Admin\scss\common\light\components\_cards.scss" />
+    <Content Include="Admin\scss\common\light\components\_checkbox-radio.scss" />
+    <Content Include="Admin\scss\common\light\components\_dropdown.scss" />
+    <Content Include="Admin\scss\common\light\components\_forms.scss" />
+    <Content Include="Admin\scss\common\light\components\_icons.scss" />
+    <Content Include="Admin\scss\common\light\components\_lists.scss" />
+    <Content Include="Admin\scss\common\light\components\_pagination.scss" />
+    <Content Include="Admin\scss\common\light\components\_popover.scss" />
+    <Content Include="Admin\scss\common\light\components\_portfolio.scss" />
+    <Content Include="Admin\scss\common\light\components\_preview.scss" />
+    <Content Include="Admin\scss\common\light\components\_tables.scss" />
+    <Content Include="Admin\scss\common\light\components\_todo-list.scss" />
+    <Content Include="Admin\scss\common\light\components\_toggle-switch.scss" />
+    <Content Include="Admin\scss\common\light\components\_tooltips.scss" />
+    <Content Include="Admin\scss\common\light\landing-screens\_auth.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_animation.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_badges.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_blockqoute.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_breadcrumbs.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_buttons.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_cards.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_misc.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_no-ui-slider.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_pagination.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_popovers.scss" />
+    <Content Include="Admin\scss\common\light\mixins\_tooltips.scss" />
+    <Content Include="Admin\scss\common\light\_background.scss" />
+    <Content Include="Admin\scss\common\light\_demo.scss" />
+    <Content Include="Admin\scss\common\light\_fonts.scss" />
+    <Content Include="Admin\scss\common\light\_footer.scss" />
+    <Content Include="Admin\scss\common\light\_functions.scss" />
+    <Content Include="Admin\scss\common\light\_misc.scss" />
+    <Content Include="Admin\scss\common\light\_reset.scss" />
+    <Content Include="Admin\scss\common\light\_typography.scss" />
+    <Content Include="Admin\scss\common\light\_utilities.scss" />
+    <Content Include="Admin\scss\common\light\_variables.scss" />
+    <Content Include="Admin\scss\vertical-layout-light\style.scss" />
+    <Content Include="Admin\scss\vertical-layout-light\_layouts.scss" />
+    <Content Include="Admin\scss\vertical-layout-light\_navbar.scss" />
+    <Content Include="Admin\scss\vertical-layout-light\_settings-panel.scss" />
+    <Content Include="Admin\scss\vertical-layout-light\_sidebar.scss" />
+    <Content Include="Admin\scss\vertical-layout-light\_variables.scss" />
+    <Content Include="Admin\scss\vertical-layout-light\_vertical-wrapper.scss" />
+    <Content Include="Admin\vendors\font-awesome\fonts\fontawesome-webfont.eot" />
+    <Content Include="Admin\vendors\font-awesome\fonts\fontawesome-webfont.ttf" />
+    <Content Include="Admin\vendors\font-awesome\fonts\fontawesome-webfont.woff" />
+    <Content Include="Admin\vendors\font-awesome\fonts\fontawesome-webfont.woff2" />
+    <Content Include="Admin\vendors\font-awesome\fonts\FontAwesome.otf" />
+    <Content Include="Admin\vendors\mdi\fonts\materialdesignicons-webfont.eot" />
+    <Content Include="Admin\vendors\mdi\fonts\materialdesignicons-webfont.ttf" />
+    <Content Include="Admin\vendors\mdi\fonts\materialdesignicons-webfont.woff" />
+    <Content Include="Admin\vendors\mdi\fonts\materialdesignicons-webfont.woff2" />
+    <Content Include="Admin\vendors\tinymce\bower.json" />
+    <Content Include="Admin\vendors\tinymce\composer.json" />
+    <Content Include="Admin\vendors\tinymce\package.json" />
+    <Content Include="Admin\vendors\tinymce\readme.md" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\fonts\tinymce-small.eot" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\fonts\tinymce-small.ttf" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\fonts\tinymce-small.woff" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\fonts\tinymce.eot" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\fonts\tinymce.ttf" />
+    <Content Include="Admin\vendors\tinymce\skins\lightgray\fonts\tinymce.woff" />
+    <Content Include="Admin\vendors\typicons\LICENCE.md" />
+    <Content Include="Admin\vendors\typicons\typicons.eot" />
+    <Content Include="Admin\vendors\typicons\typicons.ttf" />
+    <Content Include="Admin\vendors\typicons\typicons.woff" />
+    <Content Include="Guest\scss\style.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.eot" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.ttf" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.woff" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.woff2" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\fonts\FontAwesome.otf" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\animated.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\bordered-pulled.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\core.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\fixed-width.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\font-awesome.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\icons.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\larger.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\list.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\mixins.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\path.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\rotated-flipped.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\screen-reader.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\stacked.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\less\variables.less" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\font-awesome.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_animated.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_bordered-pulled.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_core.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_fixed-width.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_icons.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_larger.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_list.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_mixins.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_path.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_rotated-flipped.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_screen-reader.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_stacked.scss" />
+    <Content Include="Guest\Login\fonts\font-awesome-4.7.0\scss\_variables.scss" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-Black.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-BlackItalic.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-Bold.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-BoldItalic.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-ExtraBold.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-ExtraBoldItalic.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-ExtraLight.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-ExtraLightItalic.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-Italic.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-Light.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-LightItalic.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-Medium.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-MediumItalic.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-Regular.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-SemiBold.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-SemiBoldItalic.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-Thin.ttf" />
+    <Content Include="Guest\Login\fonts\montserrat\Montserrat-ThinItalic.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-Black.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-BlackItalic.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-Bold.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-BoldItalic.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-ExtraBold.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-ExtraBoldItalic.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-ExtraLight.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-ExtraLightItalic.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-Italic.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-Light.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-LightItalic.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-Medium.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-MediumItalic.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-Regular.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-SemiBold.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-SemiBoldItalic.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-Thin.ttf" />
+    <Content Include="Guest\Login\fonts\poppins\Poppins-ThinItalic.ttf" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap.css.map" />
+    <Content Include="Guest\Login\vendor\bootstrap\css\bootstrap.min.css.map" />
+    <None Include="packages.config" />
+    <Content Include="Seller\SellerMaster.Master" />
+    <Content Include="User\UserMaster.Master" />
+    <Content Include="User\scss\style.scss" />
+    <Content Include="User\Payment\pay.Master" />
+    <Content Include="Seller\css\.DS_Store" />
+    <Content Include="Seller\css\bootstrap\.DS_Store" />
+    <Content Include="Seller\css\bootstrap\mixins\.DS_Store" />
+    <Content Include="Seller\fonts\.DS_Store" />
+    <Content Include="Seller\images\.DS_Store" />
+    <Content Include="Seller\js\.DS_Store" />
+    <Content Include="Seller\scss\.DS_Store" />
+    <Content Include="Seller\scss\bootstrap\.DS_Store" />
+    <Content Include="Seller\scss\bootstrap\bootstrap-grid.scss" />
+    <Content Include="Seller\scss\bootstrap\bootstrap-reboot.scss" />
+    <Content Include="Seller\scss\bootstrap\bootstrap.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_alert.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_background-variant.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_badge.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_border-radius.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_box-shadow.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_breakpoints.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_buttons.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_caret.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_clearfix.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_deprecate.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_float.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_forms.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_gradients.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_grid-framework.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_grid.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_hover.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_image.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_list-group.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_lists.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_nav-divider.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_pagination.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_reset-text.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_resize.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_screen-reader.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_size.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_table-row.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_text-emphasis.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_text-hide.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_text-truncate.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_transition.scss" />
+    <Content Include="Seller\scss\bootstrap\mixins\_visibility.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_align.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_background.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_borders.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_clearfix.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_display.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_embed.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_flex.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_float.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_overflow.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_position.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_screenreaders.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_shadows.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_sizing.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_spacing.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_stretched-link.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_text.scss" />
+    <Content Include="Seller\scss\bootstrap\utilities\_visibility.scss" />
+    <Content Include="Seller\scss\bootstrap\vendor\_rfs.scss" />
+    <Content Include="Seller\scss\bootstrap\_alert.scss" />
+    <Content Include="Seller\scss\bootstrap\_badge.scss" />
+    <Content Include="Seller\scss\bootstrap\_breadcrumb.scss" />
+    <Content Include="Seller\scss\bootstrap\_button-group.scss" />
+    <Content Include="Seller\scss\bootstrap\_buttons.scss" />
+    <Content Include="Seller\scss\bootstrap\_card.scss" />
+    <Content Include="Seller\scss\bootstrap\_carousel.scss" />
+    <Content Include="Seller\scss\bootstrap\_close.scss" />
+    <Content Include="Seller\scss\bootstrap\_code.scss" />
+    <Content Include="Seller\scss\bootstrap\_custom-forms.scss" />
+    <Content Include="Seller\scss\bootstrap\_dropdown.scss" />
+    <Content Include="Seller\scss\bootstrap\_forms.scss" />
+    <Content Include="Seller\scss\bootstrap\_functions.scss" />
+    <Content Include="Seller\scss\bootstrap\_grid.scss" />
+    <Content Include="Seller\scss\bootstrap\_images.scss" />
+    <Content Include="Seller\scss\bootstrap\_input-group.scss" />
+    <Content Include="Seller\scss\bootstrap\_jumbotron.scss" />
+    <Content Include="Seller\scss\bootstrap\_list-group.scss" />
+    <Content Include="Seller\scss\bootstrap\_media.scss" />
+    <Content Include="Seller\scss\bootstrap\_mixins.scss" />
+    <Content Include="Seller\scss\bootstrap\_modal.scss" />
+    <Content Include="Seller\scss\bootstrap\_nav.scss" />
+    <Content Include="Seller\scss\bootstrap\_navbar.scss" />
+    <Content Include="Seller\scss\bootstrap\_pagination.scss" />
+    <Content Include="Seller\scss\bootstrap\_popover.scss" />
+    <Content Include="Seller\scss\bootstrap\_print.scss" />
+    <Content Include="Seller\scss\bootstrap\_progress.scss" />
+    <Content Include="Seller\scss\bootstrap\_reboot.scss" />
+    <Content Include="Seller\scss\bootstrap\_root.scss" />
+    <Content Include="Seller\scss\bootstrap\_spinners.scss" />
+    <Content Include="Seller\scss\bootstrap\_tables.scss" />
+    <Content Include="Seller\scss\bootstrap\_toasts.scss" />
+    <Content Include="Seller\scss\bootstrap\_tooltip.scss" />
+    <Content Include="Seller\scss\bootstrap\_transitions.scss" />
+    <Content Include="Seller\scss\bootstrap\_type.scss" />
+    <Content Include="Seller\scss\bootstrap\_utilities.scss" />
+    <Content Include="Seller\scss\bootstrap\_variables.scss" />
+    <Content Include="Seller\scss\style.scss" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Assests\Music\" />
+    <Folder Include="Assests\UserDocs\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>57091</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:57091/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

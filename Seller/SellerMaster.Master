@@ -1,0 +1,109 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="SellerMaster.master.cs" Inherits="MusicalInstruments.Seller.SellerMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+   <title>Sidebar 01</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900" rel="stylesheet">
+		
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+		<link rel="stylesheet" href="css/style.css">
+     
+   
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    
+</head>
+<body>
+   <div class="wrapper d-flex align-items-stretch">
+      
+  
+			<nav id="sidebar">
+				<div class="p-4 pt-5">
+                  <asp:Image ID="imgLogo" CssClass="logo rounded-circle mb-5" runat="server" />
+	        <ul class="list-unstyled components mb-5">
+                 <li class="active">
+	              <a href="SellerHome.aspx">Home</a>
+	          </li>
+                <li >
+	            <a href="#profilesubmenu" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle">Profile</a>
+	            <ul class="collapse list-unstyled" id="profilesubmenu">
+                <li>
+                    <a href="ViewSellerProfile.aspx">Profile View</a>
+                </li>
+                <li>
+                    <a href="EditSellerProfile.aspx">Edit Profile</a>
+                </li>
+                <li>
+                    <a href="SellerChangePassword.aspx">Change Password</a>
+                </li>
+	            </ul>
+	          </li>
+	          <li >
+	            <a href="#homeSubmenu" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle">Manage instruments</a>
+	            <ul class="collapse list-unstyled" id="homeSubmenu">
+                <li>
+                    <a href="InstrumentReg.aspx">Add Instrument</a>
+                </li>
+                <li>
+                    <a href="InstrumentsView.aspx">View Instrumnets</a>
+                </li>
+                <li>
+                    <a href="AddStock.aspx">Add Stock</a>
+                </li>
+	            </ul>
+	          </li>
+
+	          <li>
+              <a href="#pageSubmenu" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle">Orders</a>
+              <ul class="collapse list-unstyled" id="pageSubmenu">
+                <li>
+                    <a href="OrdersPaid.aspx">Pade</a>
+                </li>
+                <li>
+                    <a href="OrdersShipped.aspx">Shipped</a>
+                </li>
+                <li>
+                    <a href="OrderOutNow.aspx">Out For Delivery</a>
+                </li>
+                    <li>
+                    <a href="OrderDelivered.aspx">Deliverd</a>
+                </li>
+              </ul>
+	          </li>
+
+	          <li>
+              <a href="ViewFeedbacks.aspx">Feedbacks</a>
+	          </li>
+                 <li>
+	              <a href="../Guest/GuestHome.aspx">Logout</a>
+	          </li>
+
+	        
+	        </ul>
+
+	        <div class="footer">
+	        	<p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+						  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">MusicMill.com</a>
+						  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+	        </div>
+
+	      </div>
+    	</nav>
+      
+    <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+     <script src="js/jquery.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
